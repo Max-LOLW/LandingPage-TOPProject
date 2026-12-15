@@ -14,35 +14,34 @@ body {
 
 .container.header {
     background-color: #343A40;
+    min-height: 20.313rem;
 }
 
 .container.nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0.5rem 0rem 2rem 0rem;
+    margin-bottom: 3rem;
 }
 
 .container.maxWidthAndCentering {
     max-width: 62.5rem;
-    /* border: 1px solid #ffffff; */
     margin: auto;
 }
 
 .logo {
-    color: #CED4DA;
+    color: #ffffff;
     font-size: 24px;
 }
 
 .unorderedList {
     display: flex;
-    color: #CED4DA;
     gap: 20px;
 
 }
 
 a {
-    color: #CED4DA;
+    color: #ffffff;
     font-size: 16px;
     text-decoration: underline;
     text-decoration-color: #00b4d8;
@@ -56,7 +55,6 @@ a {
     margin: auto;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 32px;
 }
 
 
@@ -64,12 +62,14 @@ a {
     font-size: 48px;
     font-weight: 900;
     max-width: 400px;
-    color: #CED4DA;
+    color: #ffffff;
+    margin: 0 0 0.313rem 0;
 }
 
 .heroSecondaryText {
-    color: #CED4DA;
+    color: #ced1d4;
     font-size: 18px;
+    font-weight: 300;
     max-width: 450px;
 }
 
@@ -79,23 +79,70 @@ a {
     background-color: #474849;
 }
 
+.formForSignUpButton {
+    margin-bottom: 32px;
+}
+
 .signUpButton {
     margin: 10px 0px 10px;
     padding: 5px 20px;
     border-radius: 5px;
     border: none;
-    background-color: #0508b3;
-    color: #CED4DA;
+    background-color: transparent;
+    color: #ffffff;
     font-weight: bold;
     text-align: center;
     cursor: pointer;
-}
-
-.formForSignUpButton {
-    margin-bottom: 32px;
+    text-decoration: underline;
+    text-decoration-color: #00b4d8;
 }
 
 em {
     color: #ADB5BD;
     font-size: small;
 }
+
+main {
+    background-color: #F8F9FA;
+}
+
+.container.divForH2 {
+    color: #1c1f22;
+    text-align: center;
+    padding: 1.5rem 0 1.5rem 0;
+}
+
+.container.mainOne {
+    min-height: 18.75rem;
+}
+
+.container.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.cardOne, 
+.cardTwo, 
+.cardThree, 
+.cardFour {
+    max-width: 200px;
+    margin: 5px
+}
+
+.carImg {
+    border: .25rem solid #13365c;
+    border-radius: 1rem;
+}
+
+.carImg:hover {
+    box-shadow: 0px 0px 50px 1px #13365c;
+}
+
+.carText {
+    text-align: center;
+    padding: 0.156rem 1rem 0 1rem;
+    font-size: 13px;
+    color: #272829;
+}
+
