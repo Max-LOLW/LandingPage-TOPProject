@@ -248,8 +248,9 @@ a {
 }
 
 @media screen and (max-width: 850px) {
-    .container.SContainerForHeroAndImg {
+    .container.mainContainerForHeroAndImg {
         justify-content: center;
+        color: pink;
     }
 
     .heroSecondaryText {
