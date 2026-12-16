@@ -83,27 +83,32 @@ a {
     margin-bottom: 32px;
 }
 
-.signUpButton {
+.signUpButtonHeader {
+    border: 1px solid white;
     margin: 10px 0px 10px;
     padding: 5px 20px;
     border-radius: 5px;
-    border: none;
-    background-color: transparent;
+    background-color: #343A40;
     color: #ffffff;
     font-weight: bold;
     text-align: center;
-    cursor: pointer;
     text-decoration: underline;
     text-decoration-color: #00b4d8;
+    cursor: pointer;
 }
 
-em {
+.emForButton {
     color: #ADB5BD;
     font-size: small;
 }
 
-main {
+.container.mainSectionOne {
     background-color: #F8F9FA;
+    flex-shrink: 0;
+}
+
+.container.mainSectionTwo {
+    background-color: #DEE2E6;
     flex-shrink: 0;
 }
 
@@ -113,15 +118,12 @@ main {
     padding: 1.5rem 0 1.5rem 0;
 }
 
-.container.mainOne {
-    min-height: 18.75rem;
-}
-
 .container.cards {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 2rem;
+    padding: 0 0 48px 0;
 }
 
 .cardOne, 
@@ -153,6 +155,87 @@ main {
     color: #272829;
 }
 
+.container.mainDivForSectionTwoQuoteAndAuthor {
+    display: flex;
+    justify-content: center;
+    padding: 3.6rem;
+}
+
+.container.sectionTwoQuote {
+    max-width: 600px;
+}
+
+.pForSectionTwoQuoteAuthor {
+    text-align: end;
+}
+
+.emForQuote {
+    color: #6a6e72;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.container.mainSectionThree {
+    background-color: #F8F9FA;
+    flex-shrink: 0;
+}
+
+.container.mainDivForContactButton {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container.mainDivForSignUp {
+    background-color: #13365c;
+    color: white;
+    border-radius: 10px;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 2rem
+}
+
+.container.secondDivForSignUp {
+}
+
+.pForSignUpBold {
+    font-weight: 600;
+    font-size: larger;
+    padding-bottom: 10px;
+}
+
+.pForSignUpForNewsletter {
+    font-weight: 300;
+}
+
+.container.divForButtonSignUp {
+    background-color: #13365c;
+    padding: 0rem 4rem 0rem 2rem;
+    display: flex;
+    align-items: center;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.signUpButton {
+    border: 1px solid white;
+    background-color: #13365c;
+    margin: 10px 0px 10px;
+    padding: 5px 20px;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: #00b4d8;
+    cursor: pointer;
+}
+
+
+
 @media screen and (max-width: 850px) {
     .container.mainContainerForHeroAndImg {
         justify-content: center;
@@ -167,6 +250,19 @@ main {
     .container.cards {
         gap: 1rem;
     }
+
+    .container.mainDivForSignUp {
+        flex-direction: column;
+        width: 400px;
+    }
+
+    .signUpButton {
+        width: 200px;
+        margin: auto;
+        margin-top: 1rem;
+    }
+
+
 }
 
 @media screen and (max-width: 450px) {
